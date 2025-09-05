@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h1{
+            text-align: center;
+            color: blanchedalmond;
+        }
+        .box{
+            background-color: yellow;
+            width: 200px;
+            height: 50px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 10px;
+        }
+        #container{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin: 1em;
+        }
+        .op{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        button{
+            cursor: pointer;
+            margin: 5px;padding: 5px;
+            border: none;border-radius: 5px;
+        }
+        button:hover{
+            background-color: rgb(92, 92, 232);
+        }
+        body{
+            background-color: brown;
+            width: 99%;
+        }
+        .winbox{
+            background-color: rgb(77, 16, 217);
+            color: white;
+        }
+        .hb{
+            border: 5px solid rgb(11, 175, 226);
+        }
+      @media (max-width: 450px) {
+      h1 {
+        font-size: 20px;
+      }
+      .box {
+        width: 150px;
+        height: 45px;
+        font-size: 13px;
+        margin: auto;
+      }
+      #container {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+        margin: 0.5em;
+      }
+      button {
+        width: 100%;
+        max-width: 250px;
+        font-size: 14px;
+        padding: 8px;
+      }
+      #result {
+        font-size: 16px;
+        margin: 1em;
+      }
+    }
+    </style>
+</head>
+<body>
+    <h1>Lottery game</h1>
+    <div id="container">
+        <!-- <div class="box winbox hb">1.100 Cash</div> -->
+    </div>
+    <div class="op">
+        <h2 id="result">Click to Test Your Luck!</h2>
+
+        <button id="click">Pick a Number</button>
+        <button id="reset">Reset</button>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
